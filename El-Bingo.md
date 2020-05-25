@@ -12,5 +12,7 @@ Como el resto de juegos, todas las funciones del bingo se encuentran en la libre
 * `void saldobingo(int *saldo,int mas);` Esta función tiene una complejidad mínima, su único objetivo es modificar el saldo incrementándolo con el `int mas`, solamente para no ocupar más en el código final y utilizar al máximo las funciones.  
   
   
-##¿Como funciona el Bingo?  
+## ¿Cómo funciona el Bingo?  
+El funcionamiento del bingo es sencillo y se asemeja bastante a lo que ocurriría en un bingo real, solo que mucho más automatizado y directo  
+1. Comienzo
 
