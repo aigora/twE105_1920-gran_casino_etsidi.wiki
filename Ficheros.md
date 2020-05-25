@@ -8,7 +8,7 @@ typedef struct{
 		char nombre[30];
 		char apellido[30];
 		char contrasena[15]; 
-		int saldo; //int, long int
+		float saldo;
 		  int carton[3][5];
 }usuario;
 ```  
