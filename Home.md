@@ -21,5 +21,15 @@ Uno de las características del trabajo en la que todos coincidimos fue en que t
 En cuanto a lo que supone el entorno del código, como puede ser el registro de usuarios, el menú de inicio o el guardado de los datos modificados en un nuevo fichero se realizó conjuntamente mediante videollamadas. Estas reuniones las realizábamos mediante la aplicación [Discord](https://discord.com/)
   
   
-## Funcionamiento de la estructura global del Casino
-
+## Funcionamiento de la estructura global del Casino  
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Diagrama%20de%20flujo.png)
+Los datos de los usuarios están recogidos en un vector de estructuras, siendo la estructura:  
+```
+typedef struct{
+		char nombre[30];
+		char apellido[30];
+		char contrasena[15];
+		float saldo; //int, long int
+		int carton[3][5];
+}usuario;
+ ```
