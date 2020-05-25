@@ -33,3 +33,5 @@ typedef struct{
 		int carton[3][5];
 }usuario;
  ```
+En el comienzo del programa se realiza el registro de los usuarios utilizando lecturas de ficheros, comparación de cadenas y añadido en los ficheros 
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/registro.PNG)
