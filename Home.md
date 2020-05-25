@@ -10,4 +10,16 @@ int aleato(int minimo,int maximo)
 		return numero;
 	}
 ```  
-Esta función hace uso de las librerías `time.h`y `stdlib.h`. Su función es obtener un numero entre los intervalos fijados.  
+Esta función hace uso de las librerías `time.h` y `stdlib.h`. Su función es obtener un numero entre los intervalos fijados.
+## ¿Cómo nos hemos repartido el trabajo?  
+Uno de las características del trabajo en la que todos coincidimos fue en que tuviese una buena repartición de la carga de trabajo. Para ello decidimos estructurar el casino en 4 juegos diferentes, sin saber en un principio cuales iban a ser con seguridad. Tras una pequeña investigación de los juegos que puede haber en un casino llegamos a los siguientes:  
+* La ruleta-@alvallcue  
+* Blackjack-@Ssanchez2002  
+* Máquina tragaperras-@msanzp  
+* El bingo-@idopazo  
+  
+En cuanto a lo que supone el entorno del código, como puede ser el registro de usuarios, el menú de inicio o el guardado de los datos modificados en un nuevo fichero se realizó conjuntamente mediante videollamadas. Estas reuniones las realizábamos mediante la aplicación [Discord](https://discord.com/)
+  
+  
+## Funcionamiento de la estructura global del Casino
+
