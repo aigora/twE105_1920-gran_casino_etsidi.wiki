@@ -8,3 +8,8 @@ Como el resto de juegos, todas las funciones de la ruleta se encuentran en la li
 * `int comprobarDocena(int numero)`Igual que en el caso anterior pero esta vez con las docenas.
 * `int comprobarFila(int numero)`Aquí la funcion comprueba las filas.
 * `int compruebaCalle(int numero)`Esta función tiene el propósito de comprobar en cual de las 12 calles se encuentra nuestro número.
+
+## Mecanismo de funcionamiento de la ruleta
+
+
+
