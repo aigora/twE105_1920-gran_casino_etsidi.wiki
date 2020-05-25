@@ -29,7 +29,7 @@ Una vez se hayan diseñado o seleccionado los cartones se comienza automáticame
 Si se encuentra una linea se imprime este mensaje y se incrementa el contador del número de lineas de 0, que será esencial para la posterior asignación de los premios  
 ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/linea.PNG)  
    
-###3.Final
+### 3.Final  
 Si se obtiene bingo, es decir que todos los elementos del cartón ya han salido, obtiene bingo y por lo tanto gana la partida el primero que consiga esto, es decir no va a haber dos ganadores, solo un por partida, el resto ganará el dinero de lineas. 
 Además terminará el juego y se imprimirán las ganancias de cada uno ya sumadas a su saldo:  
 ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/final.PNG)
