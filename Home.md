@@ -10,4 +10,4 @@ int aleato(int minimo,int maximo)
 		return numero;
 	}
 ```  
-Esta función hace uso de las librerías `time.h`y `stdlib.h. Su función es obtener un numero entre los intervalos fijados.  
+Esta función hace uso de las librerías `time.h`y `stdlib.h`. Su función es obtener un numero entre los intervalos fijados.  
