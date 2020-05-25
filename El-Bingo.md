@@ -24,7 +24,8 @@ Una vez se ejecutan las reglas se inicia un bucle que va a ir pidiendo a los usu
 Una vez sacado el cartón se da la opción de guardarlo en el fichero `cartones.txt`, manteniéndolo para siguientes jugadas
 
 ### 2.Desarrollo de la acción  
-Una vez se hayan diseñado o seleccionado los cartones se comienza automáticamente a sacar números aleatorios entre el 1 y el 99. Automáticamente se ejecuta la función de comprobar si se tiene o no en el cartón y se muestre el cartón. Para continuar y sacar una nueva bola se debe pulsar enter 
+Una vez se hayan diseñado o seleccionado los cartones se comienza automáticamente a sacar números aleatorios entre el 1 y el 99. Automáticamente se ejecuta la función de comprobar si se tiene o no en el cartón y se muestre el cartón. Para continuar y sacar una nueva bola se debe pulsar enter   
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/Sacado%20de%20bolas%20.PNG)
 
 
 
