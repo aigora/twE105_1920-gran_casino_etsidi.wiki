@@ -14,5 +14,13 @@ Como el resto de juegos, todas las funciones del bingo se encuentran en la libre
   
 ## ¿Cómo funciona el Bingo?  
 El funcionamiento del bingo es sencillo y se asemeja bastante a lo que ocurriría en un bingo real, solo que mucho más automatizado y directo  
-1. Comienzo
+### 1. Comienzo  
+Primero de ejecuta la funcion reglas:  ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/reglas.PNG)  
+Una vez se ejecutan las reglas se inicia un bucle que va a ir pidiendo a los usuarios si quieren diseñar su cartón, generarlo aleatoriamente o sacarlo del fichero;descontando en cada caso su correspondiente cantidad de dinero, y si no tuviese el dinero suficiente saldría un aviso para que se ingresase más dinero.  
+  * Diseñado: ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/diseno.PNG)
+  * Aleatorio: ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/aleatorio.PNG)    
+  * Sacado de fichero: ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/fichero.PNG) Para que los cartones sacados del fichero no coincidan se instaura un bucle for para que coja el cartón de su posición y en el caso de que se llegue al `EOF`se vuelve a comenzar
+
+
+
 
