@@ -2,7 +2,7 @@
   
   
 ## jugadores.txt  
-La funcion de este fichero es básicamente guardar la información de la estructura usuario que se encuentra en el código:  
+La funcion de este [fichero](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Ficheros/jugadores.txt) es básicamente guardar la información de la estructura usuario que se encuentra en el código:  
 ```
 typedef struct{
 		char nombre[30];
