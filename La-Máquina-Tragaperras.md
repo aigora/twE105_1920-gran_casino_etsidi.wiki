@@ -1,6 +1,9 @@
-# ¿Cómo funciona la Máquina Tragaperras?  
+# Funciones en la máquina tragaperras  
 Como el resto de juegos, todas las funciones de la máquina tragaperras se encuentran en la librería `Maquina_tragaperras.h`. Las funciones y sus prototipos son los siguientes:
 * `int aleat(int minimo, int maximo)`: es una función que genera números aleatorios (está explicada en la página de inicio).
 * `void vueltas(int rodillos[3][3], int filas, int columnas)`: el principal objetivo de esta función es crear una matriz de tres filas y tres columnas, donde cada columna de esta matriz representa un rodillo de la máquina tragaperras.  
 La disposición de los números de esta matriz vendrá dada por la función de aleatoriedad. Estos números serán lo equivalente a los símbolos de una máquina tragaperras. Sin embargo, los números que pueden salir en esta matriz están comprendidos entre el 0 y el 7, ya que cuanto mayor sea la cantidad de números, más combinaciones posibles y por tanto las posibilidades de que se gane se disminuyen. 
 * ` float ganado(int rodillos[3][3], int filas, int columnas)`: esta función calcula las ganancias obtenidas por el jugador dependiendo de los números que le hayan salido. 
+
+# ¿Cómo funciona la máquina tragaperras?  
+Se trata de
