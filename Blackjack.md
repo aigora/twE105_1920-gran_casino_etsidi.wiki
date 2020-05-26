@@ -8,4 +8,4 @@ Todas las funciones que emplea el juego blackjack se encuentran en la librería 
 ## ¿Cómo funciona el Blackjack?  
 El funcionamiento del blackjack sigue la siguiente estructura:  
 ### 1. Comienzo
-Primero se ejecuta la función crear baraja y se imprime en pantalla para comprobar que no hay trampas y se imprime el saldo del jugador o jugadores. A continuación se le da la opción al jugador o jugadores de leer una breve explicación de las reglas. 
+Primero se ejecuta la función crear baraja y se imprime en pantalla para comprobar que no hay trampas y se imprime el saldo del jugador o jugadores. A continuación se le da la opción al jugador o jugadores de leer una breve explicación de las reglas. ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/1.JPG)
