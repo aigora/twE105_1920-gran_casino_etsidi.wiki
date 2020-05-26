@@ -6,6 +6,12 @@ La disposición de los números de esta matriz vendrá dada por la función de a
 * ` float ganado(int rodillos[3][3], int filas, int columnas)`: esta función calcula las ganancias obtenidas por el jugador dependiendo de los números que le hayan salido. 
 
 ## ¿Cómo funciona la máquina tragaperras?  
-### 1.Comienzo  
+### 1. Comienzo  
 Lo primero que te preguntará el juego es si sabes jugar, en caso afirmativo podrás comenzar, pero en caso de que no se sepa, se dará la opción de leer las reglas del juego. ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/maquinaslots/Comienzo.PNG?raw=true)
 Una vez se hayan leído las reglas, se le pedirá al jugador que haga su apuesta. Esta tendrá que estar comprendida entre lo que dicta el juego (5-10) y tendrá que ser menor al saldo de dicho jugador. Si no es así saldrá una aviso indicando al jugador la necesidad de ingresar más dinero si se quiere jugar.
+
+### Desarrollo de la acción  
+El programa comenzará a generar números aleatorios comprendidos entre 0-7, estos números compondrán los rodillos (columnas de la matriz) de la máquina.![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/maquinaslots/proceso.PNG?raw=true)
+
+### Final
+
