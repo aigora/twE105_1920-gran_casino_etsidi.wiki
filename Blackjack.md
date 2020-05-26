@@ -10,8 +10,12 @@ El funcionamiento del blackjack sigue la siguiente estructura:
 ### 1. Comienzo
 Primero se ejecuta la función crear baraja y se imprime en pantalla para comprobar que no hay trampas y se imprime el saldo del jugador o jugadores. A continuación se le da la opción al jugador o jugadores de leer una breve explicación de las reglas. ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/1.JPG)  
 ### 2. Juego  
-Jugará un jugador contra el crupier y tras elegir la apuesta tendrá las opciones de pedir carta, doblar su apuesta o finalizar la ronda. ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/2.JPG)  
+Jugará un jugador contra el crupier y tras elegir la apuesta tendrá las opciones de pedir carta, doblar su apuesta o finalizar la ronda. Tras elegir una opción se podrán pedir cartas hasta que el jugador desee o pierda y doblar la apuesta las veces que se quiera. ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/2.JPG)  
 * Pedir carta: ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/p.JPG)
 En este caso al superar la puntuación de 21 el jugador pierde y se acaba la ronda. Siempre que no se superen los 21 puntos el jugador podrá pedir las cartas que desee.  
-* Doblar apuesta: ![]() 
+* Doblar apuesta: ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/d.JPG)  
+* Finalizar la ronda: Cuando se elija esta opción se procederá al turno del crupier y se evaluará quién gana. Tras esto se da la posibilidad de jugar otra ronda o terminar el juego. ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/f.JPG)  
+En este caso el jugador gana. Si no quiere jugar más pasará a jugar el siguiente jugador.  
+### 3. Final  
+Tras haber jugado todos los jugadores se dará la opción de salir o de cambiar de juego. ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/blackjack/fin.JPG)
 
