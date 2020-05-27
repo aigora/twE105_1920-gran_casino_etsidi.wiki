@@ -24,7 +24,10 @@ Una vez se ejecutan las reglas se inicia un bucle que va a ir pidiendo a los usu
 Una vez sacado el cartón se da la opción de guardarlo en el fichero `cartones.txt`, manteniéndolo para siguientes jugadas
 
 ### 2.Desarrollo de la acción  
-Una vez se hayan diseñado o seleccionado los cartones se comienza automáticamente a sacar números aleatorios entre el 1 y el 99. Automáticamente se ejecuta la función de comprobar si se tiene o no en el cartón y se muestre el cartón. Para continuar y sacar una nueva bola se debe pulsar enter   
+Una vez se hayan diseñado o seleccionado los cartones se comienza automáticamente a sacar números aleatorios entre el 1 y el 99. Esto se realiza mediante un vector que se rellena con los números del 1 al 99. A continuación se ejecuta la sentencia `bolita=aleato(1,99);` y a continuación se sustituye el valor del vector donde se encuentra el valor generado por aleato por un 0. Es decir, siempre y cuando el valor del vector no sea un 0 se imprimirá el resultado de bolita, consiguiendo así que se consigan sacar todos los números del 1 al 99.  
+
+Automáticamente se ejecuta la función de comprobar si se tiene o no en el cartón y se muestre el cartón. Además se ha utilizado un `switch case` en función de los valores que devuelva `int bingolinea(int matriz[][5],int n, int c,int numero);` ya que indica si se ha conseguido linea, bingo o nada. En el caso de que se haya encontrado bino se guarda la posición en `ganador`; es por esto la razón de que la condición del bucle while sea que que `ganador==-1 ` ya que no hay posición -1 en un vector  
+Para continuar y sacar una nueva bola se debe pulsar una tecla cualquiera y enter   
 ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/Sacado%20de%20bolas%20.PNG)  
 Si se encuentra una linea se imprime este mensaje y se incrementa el contador del número de lineas de 0, que será esencial para la posterior asignación de los premios  
 ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/linea.PNG)  
