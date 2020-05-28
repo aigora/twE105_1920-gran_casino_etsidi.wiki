@@ -15,7 +15,8 @@ Como el resto de juegos, todas las funciones del bingo se encuentran en la libre
 ## ¿Cómo funciona el Bingo?  
 El funcionamiento del bingo es sencillo y se asemeja bastante a lo que ocurriría en un bingo real, solo que mucho más automatizado y directo  
 ### 1. Comienzo  
-Primero se ejecuta la función reglas:  ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/reglas.PNG)  
+Primero se ejecuta la función reglas:  ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/reglas.PNG)   
+**Tal como indica, se recomienda jugar con más de un jugador**
 Una vez se ejecutan las reglas se inicia un bucle que va a ir pidiendo a los usuarios si quieren diseñar su cartón, generarlo aleatoriamente o sacarlo del fichero;descontando en cada caso su correspondiente cantidad de dinero, y si no tuviese el dinero suficiente saldría un aviso para que se ingresase más dinero.  
   * Diseñado: ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/diseno.PNG)
   * Aleatorio: ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/aleatorio.PNG)    
@@ -33,9 +34,14 @@ Si se encuentra una linea se imprime este mensaje y se incrementa el contador de
 ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/linea.PNG)  
    
 ### 3.Final  
-Si se obtiene bingo, es decir que todos los elementos del cartón ya han salido, obtiene bingo y por lo tanto gana la partida el primero que consiga esto, es decir no va a haber dos ganadores, solo un por partida, el resto ganará el dinero de lineas. 
+Si se obtiene bingo, es decir que todos los elementos del cartón ya han salido, obtiene bingo y por lo tanto gana la partida el primero que consiga esto, es decir no va a haber dos ganadores, solo un por partida, el resto ganará el dinero de lineas. En el caso de que haya un empate, el bingo lo ganará el primer jugador de la lista que tenga bingo.
 Además terminará el juego y se imprimirán las ganancias de cada uno ya sumadas a su saldo:  
-![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/final.PNG)
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/bingo/final.PNG)  
+  
+  
+**las imágenes no corresponden a la misma jugada, por eso la incrementación de los saldos no coincide con los premios(12 por cada linea y 80 por el bingo total**  
+  
+
 
 
 
