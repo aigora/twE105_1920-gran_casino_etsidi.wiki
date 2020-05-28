@@ -16,24 +16,29 @@ El funcionamiento de este juego es muy simple y se asemeja mucho al de una rulet
 
 ### 1. Inicio
 Se da al usuario la opción de ver las reglas o empezar a jugar directamente.
-Una vez se ha superado este bucle se elige el numero de jugadores, de forma que solo se puede jugar de uno en uno, así como también se selecciona el dinero que se quiera apostar.
-//introducir imagen de esto
+Una vez se ha superado este bucle se elige el dinero que se quiera apostar (para este juego no hay apuesta mínima).
+
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/ruleta/menu%20inicial.png?raw=true)
 
 ### 2. El juego
-Una vez se ha pasado este menú de selección, el jugador selecciona la apuesta que desee de entre las 8 opciones existentes.
+Una vez pasado el menú de selección, el jugador selecciona la apuesta que desee de entre las 8 opciones existentes.
 Después, dentro de la apuesta elegida debe de, a su vez, seleccionar una de las nuevas opciones disponibles, la cual conformará la apuesta definitiva del jugador y la misma depende también de la propia característica a la que se esté apostando.
-//foto de las apuestas
+
+
 
 ### 3. Premio
 
 Si ha habido suerte, el jugador recibirá el dinero que le corresponda acorde a lo apostado.
-//foto del dinero
+
+
+
 
 ### 4. Final del juego
 
 Para terminar, se da la opción de jugar de nuevo, cambiar a otro de los juegos disponibles en el casino o abandonar la partida. 
 
-//foto del final
+
+
 
 
 
