@@ -24,20 +24,20 @@ Una vez se ha superado este bucle se elige el dinero que se quiera apostar (para
 Una vez pasado el menú de selección, el jugador selecciona la apuesta que desee de entre las 8 opciones existentes.
 Después, dentro de la apuesta elegida debe de, a su vez, seleccionar una de las nuevas opciones disponibles, la cual conformará la apuesta definitiva del jugador y la misma depende también de la propia característica a la que se esté apostando.
 
-
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/ruleta/apuestas.png?raw=true)
 
 ### 3. Premio
 
 Si ha habido suerte, el jugador recibirá el dinero que le corresponda acorde a lo apostado.
 
-
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/ruleta/ganar.png?raw=true)
 
 
 ### 4. Final del juego
 
 Para terminar, se da la opción de jugar de nuevo, cambiar a otro de los juegos disponibles en el casino o abandonar la partida. 
 
-
+![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/ruleta/cambio%20de%20juego.png?raw=true)
 
 
 
