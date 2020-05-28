@@ -37,4 +37,15 @@ En el comienzo del programa se realiza el registro de los usuarios utilizando le
 
 ![](https://github.com/aigora/twE105_1920-gran_casino_etsidi/blob/master/Imagenes%20wiki/registro.PNG)
 Posteriormente se seleccionaría el juego que se quiere jugar y ese se ejecutaría  
-Al final del código se encuentra la escritura de los datos en el fichero, incluyendo los saldos que hayan sido modificados. Este proceso se ha alcanzado almacenando en un vector de estructuras todos los datos del fichero y posteriormente ir buscando aquellas componentes del vector que compartan nombre, apellidos y contraseña(mismo usuario). A continuación se ha impuesto que el saldo de esa persona en el nuevo vector sea el que se ha modificado durante la partida `modif[i].saldo=persona[j].saldo;` 
+Al final del código se encuentra la escritura de los datos en el fichero, incluyendo los saldos que hayan sido modificados. Este proceso se ha alcanzado almacenando en un vector de estructuras todos los datos del fichero y posteriormente ir buscando aquellas componentes del vector que compartan nombre, apellidos y contraseña(mismo usuario). A continuación se ha impuesto que el saldo de esa persona en el nuevo vector sea el que se ha modificado durante la partida `modif[i].saldo=persona[j].saldo;`   
+  También se ha añadido una función que implementa saltos de lineas simulando el comando system(cls) que no utilizamos para que el código fuese portable en diferentes sistemas operativos  
+
+```
+
+	void espacios(int n)
+	{	int i;
+		for(i=0;i<n;i++)
+		{	printf("\n");
+		}
+	}  
+```
